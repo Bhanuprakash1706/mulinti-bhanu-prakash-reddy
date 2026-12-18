@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhanu Prakash | Gen AI Developer</title>
+<style>
+  :root { --bg:#07070d; --card:rgba(255,255,255,0.05); --border:rgba(255,255,255,0.12); --text:#e8e8f0; --muted:#9a9ab0; --a:#8b5cf6; --b:#3b82f6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,sans-serif; line-height:1.6; overflow-x:hidden; }
+  .glow { position:fixed; width:600px; height:600px; border-radius:50%; filter:blur(120px); opacity:.35; z-index:-1; animation:float 12s ease-in-out infinite alternate; }
+  .g1 { background:var(--a); top:-150px; left:-150px; }
+  .g2 { background:var(--b); bottom:-150px; right:-150px; animation-delay:-6s; }
+  @keyframes float { to { transform:translate(80px,60px) scale(1.15); } }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:20px 8%; position:sticky; top:0; backdrop-filter:blur(14px); background:rgba(7,7,13,.6); border-bottom:1px solid var(--border); z-index:10; }
+  nav .logo { font-weight:700; font-size:1.2rem; background:linear-gradient(90deg,var(--a),var(--b)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:24px; transition:.3s; }
+  nav a:hover { color:#fff; }
+  .hero { min-height:90vh; display:flex; flex-direction:column; justify-content:center; padding:0 8%; }
+  .tag { color:var(--a); font-weight:600; letter-spacing:2px; font-size:.85rem; text-transform:uppercase; }
+  h1 { font-size:clamp(2.6rem,7vw,5rem); line-height:1.1; margin:14px 0; }
+  h1 span { background:linear-gradient(90deg,var(--a),var(--b)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .typing { font-size:1.4rem; color:var(--muted); min-height:2rem; }
+  .typing::after { content:'|'; animation:blink 1s infinite; color:var(--a); }
+  @keyframes blink { 50% { opacity:0; } }
+  .btns { margin-top:32px; display:flex; gap:16px; flex-wrap:wrap; }
+  .btn { padding:13px 28px; border-radius:999px; text-decoration:none; font-weight:600; transition:.3s; }
+  .primary { background:linear-gradient(90deg,var(--a),var(--b)); color:#fff; box-shadow:0 0 30px rgba(139,92,246,.4); }
+  .primary:hover { transform:translateY(-3px); box-shadow:0 0 45px rgba(139,92,246,.7); }
+  .ghost { border:1px solid var(--border); color:var(--text); }
+  .ghost:hover { background:var(--card); }
+  section { padding:80px 8%; }
+  h2 { font-size:2rem; margin-bottom:30px; }
+  .about p { max-width:700px; color:var(--muted); font-size:1.1rem; }
+  .skills { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+  .skills span { padding:8px 18px; border:1px solid var(--border); border-radius:999px; background:var(--card); font-size:.9rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; backdrop-filter:blur(10px); transition:.35s; }
+  .card:hover { transform:translateY(-8px); border-color:var(--a); box-shadow:0 10px 40px rgba(139,92,246,.25); }
+  .card h3 { margin-bottom:10px; }
+  .card p { color:var(--muted); font-size:.95rem; margin-bottom:16px; }
+  .card a { color:var(--b); text-decoration:none; font-weight:600; }
+  footer { text-align:center; padding:50px 8%; color:var(--muted); border-top:1px solid var(--border); }
+  footer a { color:var(--text); margin:0 12px; text-decoration:none; }
+  footer a:hover { color:var(--a); }
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<nav>
+  <div class="logo">BP.</div>
+  <div><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="tag">Python Gen AI Developer</div>
+  <h1>Hi, I'm <span>Bhanu Prakash</span></h1>
+  <div class="typing" id="typing"></div>
+  <div class="btns">
+    <a href="#projects" class="btn primary">View Projects</a>
+    <a href="#contact" class="btn ghost">Get in touch</a>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <h2>About me</h2>
+  <p>I'm a Python Gen AI developer at Infosys. I build tools around large language models, from prompt optimization to practical AI utilities.</p>
+  <div class="skills">
+    <span>Python</span><span>Generative AI</span><span>LLMs</span><span>Claude API</span><span>Prompt Engineering</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>TokenZip Protocol</h3>
+      <p>A Python prompt-compression utility that wraps the Claude API to cut token usage.</p>
+      <a href="https://github.com/YOUR-USERNAME/tokenzip" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>Describe your next project here in one or two lines.</p>
+      <a href="#" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Project Three</h3>
+      <p>Describe another project here.</p>
+      <a href="#" target="_blank">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Let's connect</h2>
+  <p style="margin-bottom:20px">Open to ideas, collaborations and conversations about AI.</p>
+  <a href="https://github.com/YOUR-USERNAME" target="_blank">GitHub</a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">LinkedIn</a>
+  <a href="mailto:you@example.com">Email</a>
+</footer>
+
+<script>
+  const words = ['Building with Gen AI.', 'Compressing prompts.', 'Turning ideas into Python.'];
+  let w = 0, c = 0, del = false;
+  const el = document.getElementById('typing');
+  function type() {
+    const word = words[w];
+    el.textContent = word.substring(0, c);
+    if (!del && c < word.length) { c++; setTimeout(type, 80); }
+    else if (!del) { del = true; setTimeout(type, 1500); }
+    else if (c > 0) { c--; setTimeout(type, 40); }
+    else { del = false; w = (w + 1) % words.length; setTimeout(type, 300); }
+  }
+  type();
+</script>
+</body>
+</html>
